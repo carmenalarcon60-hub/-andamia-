@@ -1,0 +1,16 @@
+{
+  "slug": "andamia",
+  "nombre": "AndamIA",
+  "url": "https://carmenalarcon60@gmail.com.github.io/andamia/",
+  "doi": "009-0001-0073-8187",
+  "autores": [
+    {
+      "nombre": "Carmen Maria  Alarcon Dalgo",
+      "orcid": "0009-0001-0073-8107"
+    }
+  ],
+  "sub_es": "Tutor de IA para investigación educativa",
+  "desc_es": "Acompaña la elaboración progresiva de un anteproyecto: problema, justificación, estado del arte, marco teórico, metodología y bibliografía. El apoyo se basa únicamente en materiales revisados y autorizados por el profesorado.",
+  "sub_en": "AI tutor for educational research",
+  "desc_en": "Support the step-by-step development of a research proposal: problem, rationale, state of the art, theoretical framework, methodology and references. Guidance is based only on materials reviewed and authorised by the teaching staff."
+}

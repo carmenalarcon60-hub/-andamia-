@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "AndamIA"
+type: software
+authors:
+  - family-names: "Alarcon Dalgo"
+    given-names: "Carmen Maria"
+    affiliation: "Pontificie Universidad Cartólica del Ecuador"
+    orcid: "https://orcid.org/0009-0001-0073-8107"
+doi: "009-0001-0073-8187"
+version: "1.0.0"
+date-released: "2026-12-23"
+url: "https://carmenalarcon60@gmail.com.github.io/andamia/"
+repository-code: "https://github.com/carmenalarcon60@gmail.com/andamia"
+license: MIT
